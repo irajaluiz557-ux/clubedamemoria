@@ -1,0 +1,872 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer</title>
+<meta content="Atividades simples e ilustradas, prontas para imprimir e aplicar no dia a dia, respeitando o ritmo de cada idoso. Para familiares e cuidadores." name="description"/>
+<link href="data:," rel="icon"/>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 900;font-display:swap;src:url(./fonts/inter-7607354f1c.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light;
+  /* paleta verde-petróleo e amarelo */
+  --bg:#fffaf0;--white:#fff;--ink:#102c2a;--muted:#395552;--soft:#536a67;--line:#d8e5e1;
+  --navy:#124b20;--navy2:#006052;                  /* faixas escuras = verde-petróleo */
+  --green:#167b28;--green-d:#005244;--green-bg:#e0f5ee;   /* botões */
+  --red:#006857;--red-bg:#e0f5ee;                  /* destaques de texto (antes vermelho) */
+  --yellow:#ffce13;--blue:#153b20;--blue-bg:#e7f3f0;
+  --cover:#005246;--cover2:#002f29;
+  --r:14px;--shadow:0 1px 2px rgba(0,0,0,.05),0 6px 22px rgba(17,24,39,.07)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+picture{display:contents}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:0 18px}
+.wide{max-width:1040px}
+section{padding:56px 0}
+.gray{background:var(--bg)}
+.dark{background:var(--navy);color:#fff}
+.center{text-align:center}
+.h2{font-size:clamp(24px,5.4vw,32px);font-weight:800;text-align:center}
+.sub{color:var(--muted);text-align:center;margin:12px auto 0;max-width:520px}
+.dark .sub{color:#ddf2ed}
+.red{color:var(--red)}
+
+/* barra superior */
+.topbar{background:var(--blue);color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;line-height:1.35;text-align:center;padding:9px 12px}
+.topbar span{white-space:nowrap}.topbar i{font-style:normal;color:var(--green);margin:0 6px}
+
+/* botões */
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;gap:8px;width:100%;max-width:420px;min-height:58px;margin:0 auto;padding:14px 22px;border:0;border-radius:12px;background:var(--green);color:#fff;font:800 17px/1.2 Inter,system-ui,sans-serif;letter-spacing:.01em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--green-d),0 10px 24px rgba(251,185,0,.28);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--green-d)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn.alt{background:var(--blue);box-shadow:0 4px 0 #06241f;font-size:15px}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 4px 0 var(--green-d),0 0 0 0 rgba(251,185,0,.45)}60%{box-shadow:0 4px 0 var(--green-d),0 0 0 14px rgba(251,185,0,0)}}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:14px;font-size:13px;color:var(--soft)}
+.trust span{display:inline-flex;align-items:center;gap:5px}
+.dark .trust{color:#ddf2ed}
+.ck{width:16px;height:16px;flex:none;color:var(--green)}
+.demo-note{display:none;margin:8px auto 0;max-width:420px;font-size:12px;color:#b45309;background:#fffbeb;border:1px dashed #f59e0b;border-radius:8px;padding:6px 10px;text-align:center}
+.is-demo .demo-note{display:block}
+
+/* hero */
+.hero{background:var(--bg);padding:40px 0 48px;text-align:center}
+.hero h1{font-size:clamp(28px,7vw,44px);font-weight:800;line-height:1.1;max-width:620px;margin:0 auto}
+.hero .lead{color:var(--muted);font-size:clamp(15px,3.8vw,17px);max-width:540px;margin:16px auto 0}
+.hero #heroMock + .lead{margin:14px auto 24px}
+.pill{display:inline-block;background:var(--white);border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:600;border-radius:99px;padding:6px 14px;margin-bottom:18px;box-shadow:var(--shadow)}
+.pill b{color:var(--green-d)}
+
+/* espaço do mockup */
+.mock-slot{display:grid;place-items:center;width:min(100%,460px);aspect-ratio:1/1;margin:26px auto;border:2px dashed #cbd5e1;border-radius:16px;background:repeating-linear-gradient(135deg,#fff 0 12px,#f3f4f6 12px 24px);color:var(--soft);font-size:13px;line-height:1.5;text-align:center}
+.mock-slot.small{width:min(100%,380px);margin:0 auto}
+.mock-slot b{display:block;font-size:16px;color:var(--ink)}
+.mock-img{width:min(100%,460px);height:auto;margin:26px auto}
+
+/* galeria */
+.gal-wrap{position:relative;margin-top:28px}
+.gal{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 18px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.gal>*{flex:0 0 min(78vw,300px);scroll-snap-align:center}
+.gal.auto{display:block;overflow:hidden;overflow:clip;scroll-snap-type:none;scrollbar-width:none;padding:6px 0 18px;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.gal.auto::-webkit-scrollbar{display:none}
+.gal.auto>.gal-track{display:flex;align-items:flex-start;width:max-content;max-width:none;gap:0;margin:0;flex:none;scroll-snap-align:none;will-change:transform;animation:gal-continuo var(--gal-duration,36s) linear infinite;animation-play-state:running}
+.gal-group{display:flex;align-items:flex-start;gap:16px;padding-right:16px;flex:none;width:max-content}
+.gal-group>.a4{flex:none;width:min(78vw,300px);touch-action:pan-y;-webkit-touch-callout:none}
+.gal-group .a4 img{pointer-events:none;-webkit-user-drag:none}
+@keyframes gal-continuo{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--gal-distance,-1580px),0,0)}}
+#demo .gal .a4 img{object-fit:contain}
+button.a4{font:inherit;color:inherit}
+.gal-nav{display:flex;justify-content:center;gap:10px;margin-top:6px}
+.gal-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.zoom-hint{text-align:center;font-size:13px;color:var(--soft);margin-top:8px}
+.gal-note{font-size:15px;font-style:italic;margin-top:10px}
+
+/* O que você vai receber: capa no tablet e checklist */
+.yel{color:var(--yellow)}
+#anatomia{background:radial-gradient(ellipse at 24% 36%,#075b49 0%,#064033 40%,#032b23 100%)}
+#anatomia .receive-heading{max-width:960px;margin:0 auto 34px;line-height:1.1;text-wrap:balance}
+#anatomia .receive-heading .yel{white-space:nowrap}
+.receive-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:38px;align-items:center;max-width:540px;margin:0 auto}
+.receive-product{display:flex;justify-content:center;align-items:center;min-width:0;margin:0;padding:4px 0}
+.receive-tablet{position:relative;display:block;width:min(80vw,330px);max-width:100%;box-sizing:border-box;padding:15px 11px 13px;background:linear-gradient(145deg,#393d3c 0%,#0b1011 20%,#020404 72%,#222829 100%);border:1px solid #74817e;border-radius:24px;box-shadow:0 0 0 1px #121818,0 12px 28px rgba(0,0,0,.45),0 24px 55px rgba(0,0,0,.25)}
+.receive-tablet:before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:5px;height:5px;border:1px solid #626966;border-radius:50%;background:#151a1c;box-shadow:inset 0 0 2px #243946}
+.receive-screen{background:#071615;overflow:hidden;border-radius:11px;border:1px solid #000}
+.receive-screen img{width:100%;height:auto;display:block;user-select:none;-webkit-user-drag:none}
+.receive-card{position:relative;background:#fff;color:#102c2a;border-radius:28px;padding:35px 20px 21px;box-shadow:0 16px 40px rgba(0,0,0,.22);min-width:0}
+.receive-access{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;white-space:nowrap;background:#073b30;color:#fff;padding:8px 17px;border-radius:11px;font-weight:800;font-size:11px;letter-spacing:.02em;box-shadow:0 4px 8px #052c2333}
+.receive-access span{margin-right:6px;color:#ffd21a;font-size:14px;line-height:1}
+#anatomia .receive-card h3{color:#102c2a;text-align:center;font-size:clamp(20px,5.1vw,26px);line-height:1.13;margin:5px 0 10px;font-weight:850}
+#anatomia .receive-intro{color:#536a67;text-align:center;font-size:14px;line-height:1.45;margin:0 0 20px}
+.receive-list{list-style:none;margin:0;padding:0}
+.receive-list li{display:flex;align-items:center;min-height:43px;padding:11px 0;border-top:1px solid #e0ece6;color:#102c2a;font-size:14px;font-weight:650;line-height:1.35}
+.receive-list li:last-child{border-bottom:1px solid #e0ece6}
+.receive-check{margin-right:12px;display:grid;place-items:center;flex:0 0 17px;width:17px;height:17px;background:#07945b;color:#fff;font-size:12px;line-height:1;font-weight:800;border-radius:3px;box-shadow:inset 0 1px 0 #ffffff30}
+#anatomia .receive-more{text-align:center;color:#536a67;font-size:13px;font-weight:650;margin:18px 0 0;line-height:1.4}
+.receive-cta{margin:27px auto 0;max-width:440px;text-align:center}
+@media(min-width:820px){#anatomia .receive-heading{margin-bottom:46px}.receive-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);max-width:950px;gap:52px}.receive-tablet{width:min(100%,370px)}.receive-card{padding:38px 30px 27px}.receive-list li{font-size:15px;padding:10px 0}.receive-cta{margin-top:36px}}
+@media(max-width:370px){.receive-card{padding:32px 15px 19px;border-radius:22px}.receive-list li{font-size:13px}.receive-check{margin-right:9px}.receive-tablet{width:min(83vw,300px);padding:13px 9px 11px;border-radius:20px}}
+/* espaços A4 da galeria */
+.a4{display:block;width:100%;aspect-ratio:210/297;border-radius:10px;overflow:hidden;background:#fff;border:0;padding:0;box-shadow:0 2px 4px rgba(0,0,0,.06),0 12px 28px rgba(17,24,39,.12)}
+#demo .gal .a4{cursor:default}
+.a4 img{width:100%;height:100%;object-fit:cover}
+.a4.empty{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#f9fafb 0 12px,#f3f4f6 12px 24px);border:2px dashed #cbd5e1;box-shadow:none;text-align:center;color:var(--soft);font-size:13px;line-height:1.5}
+.a4.empty b{display:block;font-size:16px;color:var(--ink)}
+.cta-sec{margin:32px auto 0;max-width:460px;text-align:center}
+.ba-pill{display:inline-block;background:var(--yellow);color:#111;font-size:12px;font-weight:800;text-transform:uppercase;border-radius:99px;padding:6px 14px;margin-bottom:14px}
+/* listas */
+.checks li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:15.5px}
+.checks li svg{margin-top:3px}
+.dark .checks li{font-size:16px;color:#f3f4f6}
+.dark h2.yellow{color:var(--yellow);text-transform:uppercase}
+.dark .checks .ck,.dark .trust .ck{color:var(--yellow)}
+.plan .checks .ck{color:var(--green)}
+
+/* entregáveis */
+.badge{display:inline-block;background:#fef9c3;color:#854d0e;font-size:12px;font-weight:800;border-radius:6px;padding:4px 10px;margin:12px 0 6px;text-transform:uppercase}
+.mail{display:flex;gap:10px;align-items:flex-start;background:var(--blue-bg);border:1px solid #b7ded5;color:#16423c;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}
+.mail svg{flex:none;width:20px;height:20px;margin-top:1px}
+
+/* preços */
+.plans{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:44px;align-items:start}
+@media(min-width:820px){.plans{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center}}
+.plan{background:#fff;color:var(--ink);border-radius:16px;padding:24px 20px;position:relative}
+.plan h3{font-size:19px;font-weight:800;text-align:center;text-transform:uppercase}
+.plan .pname{font-size:13px;color:var(--soft);text-align:center;font-weight:600;margin-top:2px}
+.plan .checks li{font-size:14.5px;padding:6px 0;color:var(--ink)}
+.price{text-align:center;margin:18px 0 16px;border-radius:12px;padding:14px}
+.price small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--soft)}
+.price strong{display:block;font-size:44px;font-weight:900;line-height:1.05;letter-spacing:-.03em}
+.price strong sup{font-size:.42em;vertical-align:.95em;margin-right:2px}
+/* Premium: cartão branco com faixa verde-escura e detalhes dourados */
+.premium{--gold:#cb9200;--gold-l:#ffcc18;background:#fff;color:var(--ink);border:3px solid var(--gold);box-shadow:0 0 0 6px rgba(255,204,24,.28),0 28px 60px rgba(0,0,0,.35);padding:0 18px 18px;overflow:visible}
+.premium .p-head{margin:0 -18px 0;padding:24px 18px 12px;background:linear-gradient(170deg,#006154,#002c26);border-radius:13px 13px 0 0;text-align:center;border-bottom:3px solid var(--gold)}
+.premium .p-crown{width:24px;height:24px;margin:0 6px 0 0;vertical-align:-6px;display:inline-grid!important;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ffe58a,var(--gold-l) 55%,#c99a12);color:#3b2a00;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.premium .p-crown svg{width:14px;height:14px}
+.premium h3{color:var(--gold-l);font-size:14px;letter-spacing:.14em}
+.premium .pname{color:#fff;font-size:23px;font-weight:900;letter-spacing:-.02em;margin-top:4px}
+.premium .p-tag{display:block;color:#ddf2ed;font-size:14px;margin-top:4px}
+.premium .checks .ck{color:var(--gold)}
+.p-mock{width:min(100%,250px);margin:10px auto 0}
+.p-mock img{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 18px rgba(0,0,0,.18))}
+.premium .checks li.hi span{font-weight:800}
+.premium .incl{color:#9a7300;border-top-color:#f0e2b0;margin:8px 0 4px;padding-top:8px;font-size:12px}
+.premium .checks li{padding:4px 0;font-size:14px}
+.p-bonus{display:grid;grid-template-columns:1fr;gap:7px;background:#fffaeb;border:1px solid #f3e3ae;border-radius:10px;padding:10px 11px;font-size:13.5px;font-weight:700}
+.p-bonus span{display:flex;align-items:flex-start;gap:6px;line-height:1.3}
+.p-bonus i{font-style:normal}
+.p-bonus b{color:#9a7300}
+.p-bonus .ck{width:15px;height:15px;color:var(--gold);flex:none;margin-top:1px}
+.premium .bonus div{background:#fffaeb;border-color:#f3e3ae}
+.premium .bonus em{background:var(--gold-l)}
+.premium .price{background:linear-gradient(180deg,#fffaeb,#fff3cc);border:1px solid #efd98c;padding:8px 10px;margin:12px 0 10px}
+.premium .price strong{color:var(--navy);font-size:48px}
+.premium .price strong sup{color:var(--gold)}
+.premium .p-unit{display:block;margin-top:2px;color:#8a6500;font-size:13.5px;font-weight:800;text-transform:none}
+.premium .btn{min-height:58px;font-size:17px}
+.premium .p-safe{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.premium .p-safe span{display:inline-flex;align-items:center;gap:5px}
+.premium .p-safe .ck{color:var(--gold);width:14px;height:14px}
+.premium .ribbon{background:linear-gradient(90deg,#ffe58a,var(--gold-l));color:#3b2a00;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:1}
+/* Básico: limpo e honesto, sem competir com o Premium */
+.basic{padding:22px 20px}
+.basic h3{font-size:16px;color:var(--muted)}
+.basic .checks li{font-size:14px;color:var(--muted)}
+.basic .checks .ck{color:#a4c3bf}
+.basic .price strong{font-size:38px;color:var(--ink)}
+.basic .btn.alt{background:#fff;color:var(--blue);border:2px solid var(--blue);box-shadow:none;min-height:52px}
+.basic .btn.alt:hover{background:var(--blue-bg)}
+@media(min-width:820px){.premium{transform:scale(1.03)}}
+.ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--yellow);color:var(--ink);font-size:12px;font-weight:900;border-radius:99px;padding:5px 14px;white-space:nowrap;letter-spacing:.04em}
+.incl{font-size:13px;font-weight:800;color:var(--green-d);text-align:center;text-transform:uppercase;margin:16px 0 4px;border-top:1px solid var(--line);padding-top:14px}
+.bonus{display:grid;gap:8px;margin-top:6px}
+.bonus div{display:flex;gap:10px;align-items:center;background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px}
+.bonus em{flex:none;font-style:normal;font-size:11px;font-weight:800;background:var(--yellow);color:#111;border-radius:6px;padding:3px 7px}
+.no{color:#9ca3af}
+
+/* garantia */
+.guar{max-width:700px;margin:0 auto;border:2px solid #e5e7eb;border-radius:24px;padding:32px 20px 22px;text-align:center;background:#fff}
+.seal{display:block;width:150px;max-width:100%;height:auto;margin:0 auto 20px}
+.guar h2{font-size:clamp(24px,6vw,34px);font-weight:900}
+.guar mark.hl{white-space:nowrap}
+.g-txt{font-size:16px;margin:14px auto 0;max-width:600px}
+.g-note{background:#f9fafb;border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--muted);text-align:left;margin-top:12px}
+.g-note b{color:var(--ink)}
+/* faq */
+.faq{margin-top:24px;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 46px 16px 16px;font-weight:700;font-size:15px;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 16px 16px;color:var(--muted);font-size:15px}
+
+/* rodapé */
+footer{background:var(--navy);color:#cde3df;font-size:12.5px;text-align:center;padding:28px 0 90px}
+footer p+p{margin-top:8px}
+footer a{color:#d1d5db}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-bottom:10px}
+
+/* bônus */
+.bn-kick{text-align:center;color:var(--red);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+mark.hl{background:linear-gradient(transparent 55%,#fde047 55%);color:inherit;padding:0 3px}
+.bn-sub{color:var(--red);font-weight:800;font-size:clamp(16px,4vw,19px);text-align:center;margin-top:12px}
+.bn-sub svg{width:21px;height:21px;display:inline-block;vertical-align:-4px;margin-right:6px}
+.bn-list{display:grid;gap:28px;margin-top:36px}
+.bn{position:relative;background:#fff;border:2px dashed var(--red);border-radius:18px;padding:30px 16px 18px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:center;text-align:left}
+.bn-img{max-width:330px;margin:0 auto}
+.bn-tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:13px;font-weight:800;border-radius:99px;padding:6px 16px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.bn-tag svg{width:15px;height:15px;color:var(--yellow)}
+.bn-img{width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden}
+.bn-img img{width:100%;height:100%;object-fit:contain}
+.bn-img.empty{display:grid;place-items:center;border:2px dashed #cbd5e1;background:repeating-linear-gradient(135deg,#fff 0 12px,#f3f4f6 12px 24px);color:var(--soft);font-size:11px;line-height:1.4;text-align:center}
+.bn-img.empty b{display:block;font-size:12px;color:var(--ink)}
+.bn-ch{color:var(--red);font-weight:700;font-size:12px;line-height:1.3}
+.bn h3{font-size:16.5px;font-weight:800;line-height:1.25;margin-top:3px}
+.bn-desc{color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:6px}
+.bn-val{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#fef9c3;border:1.5px solid #ca8a04;border-radius:99px;padding:4px 10px;font-weight:800;font-size:11.5px}
+.bn-val s{color:var(--soft)}
+@media(min-width:820px){.bn-list{max-width:760px;margin-left:auto;margin-right:auto}.bn{grid-template-columns:46% minmax(0,1fr);gap:24px;padding:30px 24px 20px}.bn h3{font-size:19px}.bn-desc{font-size:14.5px}}
+/* Revisão rápida */
+.testi-box{max-width:560px;margin:0 auto;background:#fff;border:2px solid #f0d27a;border-radius:22px;padding:30px 16px 24px;box-shadow:0 0 0 5px rgba(255,204,24,.14),0 14px 34px rgba(0,0,0,.07)}
+.testi-box .h2{font-size:clamp(22px,5.6vw,30px)}
+.testi{display:grid;gap:16px;width:min(100%,440px);margin:28px auto 0}
+.testi details{background:#f3f8f6;border:1px solid var(--line);padding:14px;border-radius:12px;text-align:left}
+.testi summary{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.35}
+.testi summary::-webkit-details-marker{display:none}
+.testi summary span{padding:5px 7px;color:var(--navy);background:var(--yellow);border-radius:8px;font-size:13px}
+.testi summary:after{content:"+";margin-left:auto;font-size:22px;color:var(--green-d)}
+.testi details[open] summary:after{content:"−"}
+.testi p{font-size:15px;margin:10px 0 6px;color:var(--muted)}
+.testi small{color:var(--green-d);font-size:12px}
+.ba{height:auto}.ba:before{content:"";display:block;padding-top:141.42857%}
+.lei{font-size:14px;font-size:3.6cqw;line-height:1.52;padding:6% 6% 12%}
+.lei p{margin-bottom:3%}.lei-t{font-size:15px;font-size:4cqw}.lei-s{font-size:13px;font-size:3.2cqw}
+@supports not (width:1cqw){.lei{font-size:clamp(10px,3.25vw,15px)}}
+
+
+.testi-arrow{display:block;margin:22px auto 0;width:28px;height:28px;color:var(--red)}
+
+/* barra fixa mobile */
+
+/* roleta de desconto */
+.rl{position:fixed;top:0;right:0;bottom:0;left:0;z-index:80;background:rgba(3,25,12,.82);display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
+.rl[hidden]{display:none}
+.rl-box{position:relative;width:min(100%,420px);margin:auto;background:radial-gradient(120% 80% at 50% 0,#006052 0,#124b20 55%,#002c26 100%);color:#fff;border-radius:22px;padding:30px 20px 22px;text-align:center;border:3px solid #ffcc18;box-shadow:0 0 0 6px rgba(255,204,24,.25),0 30px 80px rgba(0,0,0,.5);animation:rlIn .35s cubic-bezier(.2,1.4,.5,1)}
+@keyframes rlIn{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.rl-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:18px;cursor:pointer}
+.rl-k{display:inline-block;background:#ffce13;color:#153b20;font-weight:900;font-size:12px;letter-spacing:.06em;border-radius:99px;padding:6px 14px}
+.rl-t{font-size:clamp(22px,6vw,27px);font-weight:900;line-height:1.15;margin:12px 0 6px}
+.rl-t span{color:#ffce13}
+.rl-s{font-size:14.5px;color:#ddf2ed;margin:0 auto 14px;max-width:320px}
+.wheel-wrap{position:relative;width:min(100%,260px);aspect-ratio:1;margin:26px auto 0}
+.wheel{width:100%;height:100%;display:block;transform:rotate(0deg);will-change:transform}
+.wheel-wrap.spinning .wheel{transition:transform 4.6s cubic-bezier(.12,.67,.12,1)}
+.wheel-pin{position:absolute;top:-22px;left:50%;transform:translateX(-50%);transform-origin:50% 40%;width:36px;height:48px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4));z-index:2;overflow:visible}
+.wheel-wrap:not(.spinning):not(.done) .wheel-pin{animation:pinWiggle 1.6s ease-in-out infinite}
+@keyframes pinWiggle{0%,100%{transform:translateX(-50%) rotate(0)}50%{transform:translateX(-50%) rotate(-8deg)}}
+.wheel-hub{position:absolute;top:50%;left:50%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:4px solid #ffcc18;background:radial-gradient(circle at 35% 30%,#ffe066,#cb9200);color:#3b2a00;font:900 15px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 -4px 0 rgba(0,0,0,.15);z-index:2}
+.wheel-wrap:not(.spinning):not(.done) .wheel-hub{animation:hubPulse 1.2s ease-in-out infinite}
+@keyframes hubPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.08)}}
+.wheel .lamp{animation:lamp 1s steps(1) infinite}
+.wheel .lamp:nth-child(even){animation-delay:.5s}
+@keyframes lamp{0%{fill:#fff7c2}50%{fill:#cb9200}}
+.rl-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;margin-top:18px;border:0;border-radius:14px;background:linear-gradient(180deg,#ffe14d,#ffce13);color:#153b20;font:900 17px/1.2 Inter,system-ui,sans-serif;text-transform:uppercase;cursor:pointer;box-shadow:0 5px 0 #b89600,0 12px 24px rgba(0,0,0,.3);text-decoration:none;padding:12px 16px}
+.rl-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b89600}
+.rl-btn[disabled]{opacity:.7;cursor:default}
+.rl-btn.go{background:linear-gradient(180deg,#007761,#167b28);color:#fff;box-shadow:0 5px 0 #005244,0 12px 24px rgba(0,0,0,.3)}
+.rl-win[hidden]{display:none}
+.rl-win{animation:rlIn .45s cubic-bezier(.2,1.4,.5,1)}
+.rl-badge{display:inline-block;font-weight:900;font-size:13px;letter-spacing:.08em;background:#fff;color:#124b20;border-radius:99px;padding:6px 14px}
+.rl-off{display:inline-block;margin-top:14px;background:#cb3023;color:#fff;font-weight:900;font-size:22px;letter-spacing:.02em;border-radius:12px;padding:6px 16px;box-shadow:0 6px 18px rgba(203,48,35,.45);transform:rotate(-3deg)}
+.rl-win:not([hidden]) .rl-off{animation:offPop .6s .25s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes offPop{from{transform:rotate(-3deg) scale(0)}to{transform:rotate(-3deg) scale(1)}}
+.rl-price{display:flex;align-items:baseline;justify-content:center;gap:10px;margin:10px 0 4px}
+.rl-price s{color:#b5d7cf;font-size:18px;font-weight:700}
+.rl-price b{font-size:46px;font-weight:900;color:#ffce13;line-height:1}
+.rl-price b small{font-size:20px;margin-right:2px}
+.rl-list{list-style:none;padding:0;margin:12px auto 0;display:grid;gap:8px;text-align:left;max-width:320px}
+.rl-list li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;background:rgba(255,255,255,.08);border-radius:10px;padding:9px 12px}
+.rl-list .ck{color:#ffce13;flex:none;width:20px;height:20px}
+.rl-no{display:block;margin:14px auto 0;background:none;border:0;color:#d0e8e2;font:600 13.5px Inter,system-ui,sans-serif;text-decoration:underline;cursor:pointer;padding:6px}
+.rl.is-demo .rl-demo{display:block}
+.rl-demo{display:none;margin-top:10px;font-size:12px;color:#fde68a}
+#confetti{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;pointer-events:none;z-index:90}
+
+/* toast + painel de pendências */
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:14px;border-radius:10px;padding:12px 16px;max-width:92vw;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s;z-index:60;text-align:center}
+.toast.on{opacity:1}
+.pend{position:fixed;left:12px;bottom:76px;z-index:45;font-size:12px;max-width:min(340px,calc(100vw - 24px))}
+.pend summary{cursor:pointer;background:#fffbeb;border:1px solid #f59e0b;color:#92400e;font-weight:700;border-radius:8px;padding:8px 12px;list-style:none}
+.pend[open] summary{margin-top:6px}.pend ul{background:#fff;border:1px solid #f59e0b;border-radius:8px;margin-top:6px;padding:10px 12px 10px 26px;list-style:disc;color:#78350f;max-height:60vh;overflow:auto;box-shadow:var(--shadow)}
+.pend li{margin:3px 0}
+[hidden]{display:none!important}
+/* Cores da capa */
+.topbar{background:var(--navy);color:var(--yellow)}
+.hero h1{color:#124b20}
+.hero h1 .red{color:#004e41;background:linear-gradient(transparent 69%,#ffda48 69%,#ffda48 94%,transparent 94%)}
+.btn:not(.alt){background:var(--yellow);color:#102c2a;--green-d:#ce9000}
+.dark .trust .ck{color:var(--yellow)}
+.ba[aria-valuenow="0"] .ba-knob{transform:translate(0,-50%)}.ba[aria-valuenow="100"] .ba-knob{transform:translate(-100%,-50%)}.ba-tag{bottom:7px;font-size:11px;padding:4px 8px}.ba[aria-valuenow="0"] .ba-tag{visibility:hidden}.testi summary span{flex:none}
+.testi summary:after{flex:none}
+@supports not (inset:0){
+.testi summary span,.an-n,.checks li .ck,.p-bonus .ck,.trust span,.bn-tag svg{margin-right:9px}
+.testi summary:after{padding-left:8px}
+.gal>*{margin-right:16px}
+.a4 img{height:auto}
+}
+@font-face{font-family:"CNH Display";font-style:normal;font-weight:700 900;font-display:swap;src:url("./fonts/inter-74c31af0f6.woff") format("woff");}
+@font-face{font-family:"CNH Display";font-style:italic;font-weight:700 900;font-display:swap;src:url("./fonts/inter-ff5aff135e.woff") format("woff");}
+/* Identidade tipográfica inspirada na capa principal */
+:root{--yellow:#ffd123;--display:"CNH Display",Inter,Arial,sans-serif}
+.hero h1,.h2,.guar h2,.rl-t,.plan h3,.premium .pname{
+  font-family:var(--display);font-weight:900;text-transform:uppercase;
+  letter-spacing:.005em;line-height:1.08;
+  -webkit-text-stroke:.26px currentColor;
+}
+.hero h1{font-size:clamp(34px,9vw,53px);color:#124b20}
+.hero h1 .headline-count{
+  display:inline-block;font-size:1.12em;line-height:.96;
+  color:#ffd123;-webkit-text-stroke:1px #17362d;
+  text-shadow:0 2px 0 #8c6506,0 3px 2px rgba(0,0,0,.12);
+  white-space:nowrap;
+}
+.hero h1 .red{
+  color:#10110e;background:#ffd123;
+  border-radius:.13em;padding:0 .12em .065em;
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+.h2{font-size:clamp(29px,7vw,38px)}
+.dark .h2{color:#fff}
+.dark h2.yellow,.dark .h2 .yel{color:var(--yellow)}
+.bn h3{font-family:var(--display);font-weight:900;font-style:italic;
+  text-transform:uppercase;font-size:clamp(22px,5vw,28px);
+  line-height:1.08;letter-spacing:.005em;-webkit-text-stroke:.2px currentColor;
+  color:#102c2a}
+.bn-tag,.bn-kick,.badge,.ba-pill,.ribbon,.rl-k,.rl-badge{
+  font-family:var(--display);font-weight:900;letter-spacing:.05em;
+  font-size:15px;line-height:1.15;
+}
+.bn-tag{background:var(--yellow);color:#121310}
+.bn-tag svg{color:#121310}
+.btn,.rl-btn{font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:.025em}
+.btn.alt{font-size:18px}
+.price strong,.rl-price b{font-family:var(--display);font-weight:900;letter-spacing:0}
+.premium .pname{font-size:27px}
+.plan h3{letter-spacing:.035em}
+mark.hl,.ba-sec mark{background:#ffd123;color:#141510;padding:0 .12em;border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:360px){.hero h1{font-size:32px}.bn h3{font-size:21px}}
+
+
+/* Contraste dos títulos e cabeçalho de bônus */
+body{color:#102c2a}
+h1,h2,h3{-webkit-text-stroke:0;-webkit-text-fill-color:currentColor}
+section:not(.dark) .h2,.guar h2{
+  color:#102c2a;background:transparent;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-weight:800;font-style:normal;text-transform:none;letter-spacing:-.02em;
+  line-height:1.15;
+}
+section:not(.dark) .h2{font-size:clamp(25px,5.4vw,34px)}
+section.dark .h2{color:#fff}
+section.dark .h2 .yel,section.dark h2.yellow{color:var(--yellow)}
+.plan:not(.premium) h3{color:var(--muted)}
+.bn h3{color:#102c2a}
+.hero h1{color:#124b20}
+.hero h1 .red{color:#10110e}
+.hero h1 .headline-count{color:#ffd123;-webkit-text-stroke:1px #17362d}
+mark.hl,.ba-sec mark{color:#102c2a;background:linear-gradient(transparent 56%,#ffdd33 56%);border-radius:0;padding:0 .07em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#bonus{background:#eff6f1;color:#102c2a}
+#bonus>.wrap{max-width:840px}
+#bonus .bn-list{max-width:604px;margin-left:auto;margin-right:auto}
+#bonus .bn-kick,#bonus .bn-sub{
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color:#008443;font-weight:800;text-transform:none;
+}
+#bonus .bn-kick{font-size:clamp(13px,2.2vw,17px);letter-spacing:.065em;text-transform:uppercase;margin-bottom:14px}
+#bonus .h2{
+  color:#102c2a;background:transparent;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:clamp(26px,5.1vw,40px);font-weight:800;line-height:1.16;
+  text-transform:none;letter-spacing:-.025em;text-align:center;
+  -webkit-text-stroke:0;-webkit-text-fill-color:#102c2a;
+}
+#bonus .h2 mark{
+  color:#102c2a;-webkit-text-fill-color:#102c2a;
+  background:linear-gradient(transparent 56%,#ffdd33 56%);
+}
+#bonus .bn-sub{font-size:clamp(16px,3vw,23px);line-height:1.3;letter-spacing:0;margin:17px auto 0}
+#bonus .bn-sub svg{width:23px;height:23px;vertical-align:-4px;margin-right:6px}
+
+
+/* Subtítulos e textos auxiliares legíveis em áreas claras */
+.hero .lead,section:not(.dark) .sub{
+  color:#395552;
+  -webkit-text-fill-color:#395552;
+  opacity:1;
+  font-weight:500;
+}
+#demo .sub.gal-note{
+  color:#395552;
+  -webkit-text-fill-color:#395552;
+  opacity:1;
+  font-size:clamp(15px,3.8vw,16px);
+  font-weight:500;
+  font-style:normal;
+}
+.hero .trust,section:not(.dark) .zoom-hint,
+section:not(.dark) .ba-hint,section:not(.dark) .ba-src{
+  color:#536a67;
+  -webkit-text-fill-color:#536a67;
+  opacity:1;
+}
+#bonus .bn-kick,#bonus .bn-sub{
+  color:#008443;
+  -webkit-text-fill-color:#008443;
+  opacity:1;
+}
+#bonus .bn-desc,.guar .g-note,.faq details p,.testi details p,
+.plan .checks li,.plan .p-safe,.plan .price small,.basic .pname{
+  color:#395552;
+  -webkit-text-fill-color:#395552;
+  opacity:1;
+}
+#bonus .bn-ch,.testi small{
+  color:#006857;
+  -webkit-text-fill-color:#006857;
+}
+.guar .g-txt,.guar .g-note b,.ba-out,.testi summary,.faq summary{
+  color:#102c2a;
+  -webkit-text-fill-color:#102c2a;
+  opacity:1;
+}
+section.dark>.wrap>.sub,.dark .sub{
+  color:#ddf2ed;
+  -webkit-text-fill-color:#ddf2ed;
+  opacity:1;
+}
+
+</style>
+<style>.receive-tablet{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}.receive-screen{background:none!important;border:0!important}.red{color:#17802c!important}</style><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1156530503904852');fbq('track','PageView');</script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','100cner1ocm');</script><style>.hero-benefit{font-size:clamp(19px,4.8vw,27px);line-height:1.25;font-weight:800;color:#124b20;max-width:620px;margin:12px auto 16px;text-align:center}</style>
+<style>#para-quem{background:#fff;color:#173b24;padding:40px 0}#para-quem .h2{color:#124b20}#para-quem .sub{color:#52645a;font-size:15px;line-height:1.55}#para-quem .audience-cards{display:grid;gap:12px;margin-top:26px}#para-quem .audience-card{background:#f5faf5;border:1px solid #dce9df;border-radius:14px;padding:18px;text-align:left}#para-quem .audience-icon{display:grid;place-items:center;width:42px;height:42px;background:var(--yellow);color:#124b20;border-radius:10px;margin-bottom:14px}#para-quem .audience-card h3{font-size:18px;font-weight:800;color:#124b20;margin-bottom:7px}#para-quem .audience-card p{font-size:15px;line-height:1.5;color:#43574a}</style><link rel="preload" as="image" href="./images/kit.webp" fetchpriority="high">
+</head>
+<body><noscript><img height="1" src="https://www.facebook.com/tr?id=1156530503904852&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<!-- ==================== 0. BARRA SUPERIOR ==================== -->
+<div class="topbar"><b>🔥 OFERTA ESPECIAL VÁLIDA ATÉ: <span id="offerDate"></span>!</b></div>
+<script>(function(){var d=new Date(),p=function(n){return String(n).padStart(2,'0')};var el=document.getElementById('offerDate');if(el)el.textContent=p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear();})();</script>
+<!-- ==================== 1 + 2. HEADLINE, MOCKUP E PRIMEIRO CTA ==================== -->
+<header class="hero">
+<div class="wrap">
+<h1 id="headline"><span class="headline-count">+200</span> Atividades de Estimulação Cognitiva <span class="red">para Idosos com Alzheimer</span></h1>
+<h2 class="hero-benefit">Exercite a memória, a atenção e o raciocínio no dia a dia de quem você ama</h2>
+<div id="heroMock"><picture><img alt="+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer" class="mock-img" data-arquivo="./images/kit.webp" loading="eager" src="./images/kit.webp" width="920" height="920" fetchpriority="high" decoding="async"/></picture></div>
+<p class="lead" id="subheadline">Atividades simples e ilustradas, prontas para imprimir e aplicar no dia a dia, respeitando o ritmo de cada idoso. Para familiares e cuidadores.</p>
+<a class="btn pulse" data-go="" href="#pacotes" id="1c226eba-9e37-ea92-81f1-50bd0fee5c1f">Quero começar por R$ 10</a>
+<div class="trust">
+<span><svg class="ck" fill="none" stroke="currentColor" stroke-width="2.4" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m8 12 3 3 5-6"></path></svg>Pagamento único</span>
+<span><svg class="ck" fill="none" stroke="currentColor" stroke-width="2.4" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m8 12 3 3 5-6"></path></svg>Acesso imediato após a confirmação</span>
+<span><svg class="ck" fill="none" stroke="currentColor" stroke-width="2.4" viewbox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"></path></svg>Garantia de 7 dias</span>
+</div>
+</div>
+</header>
+<section id="para-quem"><div class="wrap"><h2 class="h2">Para Quem é Este Material?</h2><p class="sub">Criado para quem deseja estimular a memória, a atenção e o raciocínio de idosos com Alzheimer, sem precisar preparar atividades do zero.</p><div class="audience-cards"><article class="audience-card"><div class="audience-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg></div><h3>Para familiares</h3><p>Cuide de quem você ama com atividades simples que ajudam a exercitar a memória e criam momentos de conexão em família.</p></article><article class="audience-card"><div class="audience-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11V5l8-3 8 3v5c0 6.5-8 11-8 11Z"/><path d="M9 12h6m-3-3v6"/></svg></div><h3>Para cuidadores de idosos</h3><p>Tenha atividades prontas para imprimir e aplicar na rotina de cuidado, respeitando o ritmo e as habilidades de cada idoso.</p></article><article class="audience-card"><div class="audience-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M9 6V3h6v3M4 12h16m-10 0v2h4v-2"/></svg></div><h3>Para profissionais</h3><p>Conte com recursos ilustrados para complementar seus atendimentos e diversificar as atividades de estimulação cognitiva.</p></article></div></div></section>
+
+<!-- COMO ESTUDAR -->
+<section class="dark" id="anatomia">
+<div class="wrap wide">
+<h2 class="h2 receive-heading">Tudo o que você recebe para apoiar a rotina de cuidado:</h2>
+<div class="receive-layout">
+<figure class="receive-product">
+<div class="receive-tablet">
+<div class="receive-screen"><img alt="+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer" class="" data-arquivo="./images/tablet.webp" loading="lazy" src="./images/tablet.webp" width="637" height="850"/></div>
+</div>
+</figure>
+<div class="receive-card">
+<div class="receive-access"><span aria-hidden="true">⚡</span> ACESSO IMEDIATO</div>
+<h3>+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer</h3>
+<p class="receive-intro">No Plano Premium, você encontra atividades variadas para aplicar com calma e acolhimento:</p>
+<ul class="receive-list"><li><span class="receive-check">✓</span><span>Atividades de memória</span></li><li><span class="receive-check">✓</span><span>Atenção e concentração</span></li><li><span class="receive-check">✓</span><span>Linguagem e associação de palavras</span></li><li><span class="receive-check">✓</span><span>Raciocínio e sequências</span></li><li><span class="receive-check">✓</span><span>Percepção visual</span></li><li><span class="receive-check">✓</span><span>Reconhecimento de objetos</span></li><li><span class="receive-check">✓</span><span>Memória afetiva</span></li><li><span class="receive-check">✓</span><span>Atividades ilustradas prontas para imprimir</span></li></ul>
+<p class="receive-more">Escolha as atividades conforme as habilidades e preferências do idoso.</p>
+</div>
+</div>
+<div class="receive-cta"><a class="btn pulse" data-go="" href="#pacotes">QUERO ACESSAR AGORA</a></div>
+</div>
+</section>
+<!-- ==================== 3. DEMONSTRAÇÃO DO ENTREGÁVEL ==================== -->
+<section id="demo">
+<div class="wrap">
+<h2 class="h2">Veja exemplos das atividades:</h2>
+<p class="sub gal-note">Exemplos ilustrados de atividades para a rotina de cuidado.</p>
+</div>
+<div class="gal-wrap">
+<div aria-label="Exemplos de páginas do material" class="gal auto" id="gal" tabindex="0"><div class="a4" data-i="0"><picture><img alt="Memória com objetos da mesa" draggable="false" loading="lazy" src="./images/exemplo-0.webp" width="850" height="601"/></picture></div><div class="a4" data-i="1"><picture><img alt="Memória no jardim" draggable="false" loading="lazy" src="./images/exemplo-1.webp" width="850" height="601"/></picture></div><div class="a4" data-i="2"><picture><img alt="Qual figura desapareceu_" draggable="false" loading="lazy" src="./images/exemplo-2.webp" width="850" height="601"/></picture></div><div class="a4" data-i="3"><picture><img alt="Qual objeto foi acrescentado_" draggable="false" loading="lazy" src="./images/exemplo-3.webp" width="850" height="600"/></picture></div><div class="a4" data-i="4"><picture><img alt="Orientações para aplicação" draggable="false" loading="lazy" src="./images/exemplo-4.webp" width="850" height="600"/></picture></div></div>
+</div>
+</section>
+<!-- ==================== BÔNUS ==================== -->
+<section class="gray" id="bonus">
+<div class="wrap">
+<p class="bn-kick">E NÃO PARA POR AÍ</p>
+<h2 class="h2">E você ainda leva <mark class="hl">todos estes bônus</mark></h2>
+<p class="bn-sub"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="4" rx="1" width="18" x="3" y="8"></rect><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"></path></svg>Todos inclusos no Plano Premium, no mesmo pagamento</p>
+<div class="bn-list" id="bnList"></div>
+<div class="cta-sec"><a class="btn pulse" data-go="" href="#pacotes" id="247de977-4028-312f-3e24-4f4605ea2b78">Quero ver os planos</a></div>
+</div>
+</section>
+<!-- REVISÃO INTERATIVA -->
+
+<!-- ==================== 8. PLANOS E PREÇOS ==================== -->
+<section class="dark" id="pacotes">
+<div class="wrap wide">
+<h2 class="h2">Escolha seu plano e comece hoje:</h2>
+<div class="plans">
+<div>
+<div class="plan basic" id="pBasic"></div>
+</div>
+<div class="plan premium" id="pPrem"></div>
+</div>
+</div>
+</section>
+<!-- ==================== 9. GARANTIA + FAQ ==================== -->
+<section>
+<div class="wrap">
+<div class="guar">
+<img alt="Garantia de 7 dias" class="seal" decoding="async" height="150" loading="lazy" src="./images/garantia.webp" width="150"/>
+<h2>Garantia incondicional <mark class="hl">de 7 dias.</mark></h2>
+<p class="g-txt">Experimente o material. Se não estiver satisfeito, solicite o reembolso integral em até 7 dias após a compra.</p>
+<p class="g-txt" hidden="" id="refund"></p>
+<p class="g-note">Material de apoio à rotina de cuidado. Não substitui acompanhamento profissional nem tratamento médico.</p>
+</div>
+</div>
+</section>
+<section class="gray">
+<div class="wrap">
+<h2 class="h2">Perguntas frequentes</h2>
+<div class="faq" id="faq"><details><summary>Para quem é o material?</summary><p>Para familiares e cuidadores de idosos com Alzheimer. Adapte as atividades às habilidades e preferências de cada pessoa.</p></details><details><summary>Como recebo o material?</summary><p>Após a confirmação do pagamento, você recebe as instruções de acesso.</p></details><details><summary>Posso imprimir?</summary><p>Sim, o material é digital e pode ser impresso.</p></details><details><summary>Preciso pagar mensalidade?</summary><p>Não. O pagamento é único.</p></details><details><summary>Substitui tratamento médico?</summary><p>Não. É um material de apoio, não um tratamento.</p></details><details><summary>Como funciona a garantia?</summary><p>Você pode solicitar reembolso em até 7 dias após a compra.</p></details></div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div class="flinks" id="flinks"></div>
+<p>Clube da Memória — material digital de apoio à rotina de cuidado.</p>
+<p>Este site não é afiliado ao Facebook, Instagram ou à Meta Platforms, Inc.</p>
+<p id="fowner">© 2026 · Todos os direitos reservados.</p>
+</div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<!-- Roleta de desconto (abre ao clicar no Plano Básico) -->
+<div aria-labelledby="rlT" aria-modal="true" class="rl" hidden="" id="rl" role="dialog">
+<div class="rl-box">
+<button aria-label="Fechar" class="rl-x" id="rlX" type="button">✕</button>
+<div id="rlSpin">
+<span class="rl-k">ESPERA! TEM UM PRESENTE PRA VOCÊ</span>
+<h2 class="rl-t" id="rlT">Gire a roleta e desbloqueie seu presente</h2>
+<p class="rl-s">Toque em girar e descubra o que você ganhou antes de finalizar.</p>
+<div class="wheel-wrap" id="wheelWrap">
+<svg aria-hidden="true" class="wheel-pin" viewbox="-1 -7 40 57"><path d="M19 46 2 14a17 17 0 1 1 34 0Z" fill="#cb3023" stroke="#fff" stroke-linejoin="round" stroke-width="3"></path><circle cx="19" cy="16" fill="#fff" r="6"></circle></svg>
+<svg aria-hidden="true" class="wheel" id="wheel" viewbox="0 0 320 320"><circle cx="160" cy="160" fill="#003e35" r="158" stroke="#ffcc18" stroke-width="4"></circle><path d="M160 160L160.00 18.00A142 142 0 0 1 260.41 59.59Z" fill="#007561" stroke="#003e35" stroke-width="2"></path><g fill="#fff" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(22.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">PREMIUM</text><text font-size="23" font-weight="900" x="160" y="74">R$17</text></g><path d="M160 160L260.41 59.59A142 142 0 0 1 302.00 160.00Z" fill="#ffce13" stroke="#003e35" stroke-width="2"></path><g fill="#112d2a" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(67.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">BÔNUS</text><text font-size="27" font-weight="900" x="160" y="74">+4</text></g><path d="M160 160L302.00 160.00A142 142 0 0 1 260.41 260.41Z" fill="#112d2a" stroke="#003e35" stroke-width="2"></path><g fill="#fff" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(112.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">GARANTIA</text><text font-size="18" font-weight="900" x="160" y="74">7 DIAS</text></g><path d="M160 160L260.41 260.41A142 142 0 0 1 160.00 302.00Z" fill="#ffffff" stroke="#003e35" stroke-width="2"></path><g fill="#003e35" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(157.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">ATIVIDADES</text><text font-size="24" font-weight="900" x="160" y="74">+200</text></g><path d="M160 160L160.00 302.00A142 142 0 0 1 59.59 260.41Z" fill="#007561" stroke="#003e35" stroke-width="2"></path><g fill="#fff" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(202.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">PREMIUM</text><text font-size="23" font-weight="900" x="160" y="74">R$17</text></g><path d="M160 160L59.59 260.41A142 142 0 0 1 18.00 160.00Z" fill="#ffce13" stroke="#003e35" stroke-width="2"></path><g fill="#112d2a" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(247.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">BÔNUS</text><text font-size="27" font-weight="900" x="160" y="74">+4</text></g><path d="M160 160L18.00 160.00A142 142 0 0 1 59.59 59.59Z" fill="#112d2a" stroke="#003e35" stroke-width="2"></path><g fill="#fff" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(292.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">GARANTIA</text><text font-size="18" font-weight="900" x="160" y="74">7 DIAS</text></g><path d="M160 160L59.59 59.59A142 142 0 0 1 160.00 18.00Z" fill="#ffffff" stroke="#003e35" stroke-width="2"></path><g fill="#003e35" font-family="Inter,system-ui,sans-serif" text-anchor="middle" transform="rotate(337.5 160 160)"><text font-size="11" font-weight="800" letter-spacing=".5" x="160" y="46">ATIVIDADES</text><text font-size="24" font-weight="900" x="160" y="74">+200</text></g><g><circle class="lamp" cx="189.5" cy="11.9" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="243.9" cy="34.4" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="285.6" cy="76.1" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="308.1" cy="130.5" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="308.1" cy="189.5" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="285.6" cy="243.9" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="243.9" cy="285.6" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="189.5" cy="308.1" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="130.5" cy="308.1" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="76.1" cy="285.6" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="34.4" cy="243.9" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="11.9" cy="189.5" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="11.9" cy="130.5" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="34.4" cy="76.1" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="76.1" cy="34.4" fill="#fff7c2" r="4.2"></circle><circle class="lamp" cx="130.5" cy="11.9" fill="#fff7c2" r="4.2"></circle></g></svg>
+<button aria-label="Girar a roleta" class="wheel-hub" id="hub" type="button">GIRAR</button>
+</div>
+<button class="rl-btn" id="rlGo" type="button">Girar a roleta</button>
+</div>
+<div aria-live="polite" class="rl-win" hidden="" id="rlWin">
+<span class="rl-badge">CONDIÇÃO ESPECIAL</span>
+<h2 class="rl-t">+200 atividades de estimulação cognitiva e <span>4 bônus</span></h2>
+<img src="./images/kit.webp" alt="Mockup do produto com 200 atividades e 4 bônus" style="display:block;width:100%;max-width:250px;height:auto;margin:12px auto 0;object-fit:contain" width="920" height="920" loading="lazy" decoding="async">
+<div class="rl-price"><s id="rlDe">R$ 24,90</s><b id="rlPor"><small>R$</small>17,00</b></div>
+<p class="rl-s" id="rlDiff" style="margin-bottom:0">Só <b style="color:#ffce13">R$ 7,00 a mais</b> que o Plano Básico.</p>
+<ul class="rl-list" id="rlList"></ul>
+<a class="rl-btn go" href="#pacotes" id="rlBuy">Quero o Premium por R$ 17,00</a>
+<p class="rl-demo">Modo demonstração: link de checkout do desconto ainda não configurado</p>
+<button class="rl-no" id="rlNo" type="button">Não, obrigado. Quero continuar com o Básico de R$ 10,00</button>
+</div>
+</div>
+</div>
+<canvas hidden="" id="confetti"></canvas>
+<script>window.DIMS={"./images/exemplo-3.webp":[850,600],"./images/kit.webp":[920,920],"./images/exemplo-1.webp":[850,601],"./images/bonus-1.webp":[800,800],"./images/garantia.webp":[450,450],"./images/tablet.webp":[637,850],"./images/bonus-0.webp":[800,800],"./images/bonus-3.webp":[800,800],"./images/bonus-2.webp":[800,800],"./images/exemplo-0.webp":[850,601],"./images/exemplo-4.webp":[850,600],"./images/exemplo-2.webp":[850,601]};</script>
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — edite AQUI os dados comerciais da página.
+   Deixe "" ou null o que ainda não foi confirmado: a página esconde
+   automaticamente o que não estiver preenchido.
+   ===================================================================== */
+const CONFIG = {"produto": "+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer", "formato": "material digital", "headline": "<span class=\"headline-count\">+200</span> Atividades de Estimulação Cognitiva <span class=\"red\">para Idosos com Alzheimer</span>", "subheadline": "Atividades simples e ilustradas, prontas para imprimir e aplicar no dia a dia, respeitando o ritmo de cada idoso. Para familiares e cuidadores.", "checkout": {"basico": "https://pay.lowify.com.br/checkout?product_id=UY4CYD", "premium": "https://pay.lowify.com.br/checkout?product_id=5JfBOK", "premiumRoleta": "https://pay.lowify.com.br/checkout?product_id=49kamK"}, "roleta": {"ativa": true, "preco": 17}, "checkoutSeguro": false, "basico": {"nome": "Atividades essenciais", "preco": 10, "regras": 100, "acesso": "6 meses", "itens": ["100 atividades ilustradas", "Material digital para imprimir", "Acesso por 6 meses", "Garantia de 7 dias"]}, "premium": {"nome": "Coleção completa", "preco": 24.90, "selo": "MAIS COMPLETO", "acesso": "Vitalício", "itens": ["+200 atividades de estimulação cognitiva", "Atividades de memória", "Atenção e concentração", "Linguagem e associação de palavras", "Raciocínio e sequências", "Percepção visual", "Reconhecimento de objetos", "Acesso vitalício"]}, "bonus": [{"titulo": "+50 atividades de memória afetiva", "chamada": "Para conversar e recordar", "descricao": "Atividades com temas familiares e lembranças.", "imagem": "./images/bonus-0.webp", "valor": ""}, {"titulo": "+30 dinâmicas cognitivas em família", "chamada": "Para compartilhar momentos", "descricao": "Sugestões de atividades acompanhadas.", "imagem": "./images/bonus-1.webp", "valor": ""}, {"titulo": "Planner de atividades de 30 dias", "chamada": "Para organizar a rotina", "descricao": "Planeje atividades de acordo com o ritmo do idoso.", "imagem": "./images/bonus-2.webp", "valor": ""}, {"titulo": "Guia prático de aplicação para familiares e cuidadores", "chamada": "Para aplicar com acolhimento", "descricao": "Orientações para escolher e adaptar as atividades.", "imagem": "./images/bonus-3.webp", "valor": ""}], "imagens": {"mockupHero": "./images/kit.webp", "mockupPremium": "./images/kit.webp", "paginas": ["./images/exemplo-0.webp", "./images/exemplo-1.webp", "./images/exemplo-2.webp", "./images/exemplo-3.webp", "./images/exemplo-4.webp"], "espacos": 5}, "dataRevisao": "", "politicaAtualizacao": "", "acessoBasicoDetalhe": "", "reembolso": "", "suporte": {"email": "", "whatsapp": ""}, "responsavel": "", "links": {"privacidade": "", "termos": ""}, "mostrarPendencias": false};
+
+/* ======================= conteúdo das seções ======================= */
+const FAQ = () => [["Para quem é o material?", "Para familiares e cuidadores de idosos com Alzheimer. Adapte as atividades às habilidades e preferências de cada pessoa."], ["Como recebo o material?", "Após a confirmação do pagamento, você recebe as instruções de acesso."], ["Posso imprimir?", "Sim, o material é digital e pode ser impresso."], ["Preciso pagar mensalidade?", "Não. O pagamento é único."], ["Substitui tratamento médico?", "Não. É um material de apoio, não um tratamento."], ["Como funciona a garantia?", "Você pode solicitar reembolso em até 7 dias após a compra."]];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ======================= renderização ======================= */
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inlineFotos = new Map(Array.from(document.querySelectorAll('img[data-arquivo]'), i=>[i.dataset.arquivo,i.getAttribute('src')]));
+const imgSrc = src => inlineFotos.get(src) || esc(src);
+
+const avif = src => '';
+const dim = src => { const d = (window.DIMS || {})[src]; return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };   // reserva o espaço da imagem (evita a página "pular")
+const CK = '<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>';
+const brl = n => n.toFixed(2).replace('.', ',');
+
+$('headline').innerHTML = CONFIG.headline;
+$('subheadline').textContent = CONFIG.subheadline;
+
+const mockCSS = (small) => `<div class="mock-slot${small?' small':''}"><span><b>Imagem do mockup</b>Formato quadrado<br>1080 × 1080 px (PNG sem fundo)</span></div>`;
+const mockImg = src => `<img class="mock-img" src="${imgSrc(src)}"${dim(src)} alt="+200 Atividades de Estimulação Cognitiva para Idosos com Alzheimer" fetchpriority="high" decoding="async">`;
+if (!$('heroMock').querySelector('img') || $('heroMock').querySelector('img').getAttribute('data-arquivo') !== CONFIG.imagens.mockupHero)
+  $('heroMock').innerHTML = CONFIG.imagens.mockupHero ? mockImg(CONFIG.imagens.mockupHero) : mockCSS(false);   // a imagem do topo já vem no HTML para carregar mais rápido
+
+/* Galeria: as imagens são somente ilustrativas, sem ação de clique ou toque. */
+const gal = $('gal');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+gal.classList.toggle('auto', !reduce);
+if (!reduce) {
+  const track = document.createElement('div');
+  track.className = 'gal-track';
+  const group = document.createElement('div');
+  group.className = 'gal-group';
+  group.append(...Array.from(gal.children));
+  group.querySelectorAll('img').forEach(img => { img.loading = 'lazy'; img.draggable = false; });
+  track.append(group);
+  gal.append(track);
+
+  // A largura de um grupo inclui o espaço final, permitindo a passagem sem salto.
+  const appendCopy = () => {
+    const clone = group.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.append(clone);
+  };
+  const updateGallery = () => {
+    const cycle = group.getBoundingClientRect().width;
+    if (cycle <= 0) return;
+    const copies = Math.max(2, Math.ceil(gal.clientWidth / cycle) + 2);
+    while (track.children.length < copies) appendCopy();
+    track.style.setProperty('--gal-distance', (-cycle) + 'px');
+    track.style.setProperty('--gal-duration', (cycle / 45) + 's');
+  };
+  updateGallery();
+  if ('IntersectionObserver' in window) {
+    const galleryVisibility = new IntersectionObserver(entries => entries.forEach(e => { track.style.animationPlayState = e.isIntersecting ? 'running' : 'paused'; }));
+    galleryVisibility.observe(gal);
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    const galResize = new ResizeObserver(updateGallery);
+    galResize.observe(gal);
+    galResize.observe(group);
+  } else {
+    window.addEventListener('resize', updateGallery);
+  }
+  // O usuário pode rolar a página verticalmente sem interromper o carrossel.
+  gal.addEventListener('contextmenu', e => e.preventDefault());
+}
+
+/* bônus */
+const GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>';
+$('bnList').innerHTML = CONFIG.bonus.map((b, i) => `<article class="bn">
+  <span class="bn-tag">${GIFT}BÔNUS #${i+1}</span>
+  ${b.imagem ? `<div class="bn-img"><picture>${avif(b.imagem)}<img data-src="${imgSrc(b.imagem)}"${dim(b.imagem)} alt="${esc(b.titulo)}" loading="lazy" decoding="async"></picture></div>`
+             : `<div class="bn-img empty"><span><b>Imagem do bônus ${i+1}</b>1200 × 900 px (PNG sem fundo)</span></div>`}
+  <div><p class="bn-ch">${esc(b.chamada)}</p>
+  <h3>${esc(b.titulo)}</h3>
+  <p class="bn-desc">${esc(b.descricao)}</p>
+  <span class="bn-val">${b.valor ? `<s>R$ ${esc(b.valor)}</s> você não paga nada` : 'Incluso no Premium'}</span></div>
+</article>`).join('');
+
+
+
+
+
+
+
+
+
+/* planos */
+const stored = new URLSearchParams(); try { new URLSearchParams(sessionStorage.getItem('campaign')||'').forEach((v,k)=>stored.set(k,v)); } catch(e) {} new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid$|gclid$|ttclid$|src$|sck$|xcod$)/i.test(k))stored.set(k,v)}); try{sessionStorage.setItem('campaign',stored.toString())}catch(e){} function tracked(url){const u=new URL(url);stored.forEach((v,k)=>u.searchParams.set(k,v)); for(const k of ['_fbp','_fbc']){const c=document.cookie.split('; ').find(x=>x.startsWith(k+'='));if(c)u.searchParams.set(k,c.slice(k.length+1));}return u.href;} Object.keys(CONFIG.checkout).forEach(k=>CONFIG.checkout[k]=tracked(CONFIG.checkout[k]));
+const demo = { basico: !CONFIG.checkout.basico, premium: !CONFIG.checkout.premium };
+const priceHTML = (v) => `<div class="price"><small>Por apenas</small><strong><sup>R$</sup>${brl(v)}</strong><small>Pagamento único</small></div>`;
+const buyBtn = (k, label, alt) => `<div class="${demo[k]?'is-demo':''}"><a class="btn${alt?' alt':''}" href="${demo[k] ? '#pacotes' : esc(CONFIG.checkout[k])}" data-buy="${k}">${label}</a><p class="demo-note">Modo demonstração: link de checkout ainda não configurado</p></div>`;
+const B = CONFIG.basico, P = CONFIG.premium;
+$('pBasic').innerHTML = `<h3>Plano Básico</h3><p class="pname">${B.nome}</p><ul class="checks" style="margin-top:14px">${B.itens.map(t=>`<li>${CK}<span>${t}</span></li>`).join('')}</ul>${priceHTML(B.preco)}${buyBtn('basico','Quero o plano básico',true)}`;
+const CROWN = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 12H5L3 7Z"/></svg>';
+const HI = /200 atividades|vitalício/;                          // itens destacados em negrito no Premium
+const porRegra = brl(Math.floor(P.preco / 200 * 100 + 1) / 100);   // ex.: 37/250 = 0,148 → "0,15"
+$('pPrem').innerHTML = `<span class="ribbon">${P.selo}</span>
+  <div class="p-head"><h3><span class="p-crown">${CROWN}</span>Plano Premium</h3><p class="pname">${P.nome}</p></div>
+  ${CONFIG.imagens.mockupPremium ? `<div class="p-mock"><picture>${avif(CONFIG.imagens.mockupPremium)}<img data-src="${imgSrc(CONFIG.imagens.mockupPremium)}"${dim(CONFIG.imagens.mockupPremium)} alt="Mockup do Plano Premium: +200 atividades e quatro bônus" loading="lazy" decoding="async"></picture></div>` : ''}
+  <ul class="checks">${P.itens.map(t=>`<li${HI.test(t)?' class="hi"':''}>${CK}<span>${t}</span></li>`).join('')}</ul>
+  <p class="incl">+ ${CONFIG.bonus.length} bônus incluídos</p><p class="p-bonus">${CONFIG.bonus.map(b=>`<span>${CK}<i><b>Bônus:</b> ${b.titulo}</i></span>`).join('')}</p>
+  <div class="price"><small>Por apenas</small><strong><sup>R$</sup>${brl(P.preco)}</strong><small>Pagamento único</small><span class="p-unit">Menos de R$ ${porRegra} por atividade</span></div>
+  ${buyBtn('premium','Quero o plano premium')}
+  <div class="p-safe"><span>${CK}Garantia de 7 dias</span><span>${CK}Acesso imediato</span></div>`;
+
+const R = CONFIG.roleta;
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-buy]');
+  if (!a) return;
+  if (a.dataset.buy === 'basico' && R && R.ativa) { e.preventDefault(); openRoleta(); return; }
+  if (!CONFIG.checkout[a.dataset.buy] || CONFIG.checkout[a.dataset.buy]==='#pacotes') { e.preventDefault(); toast('Prévia da página. Pagamentos desativados.'); }
+});
+
+/* roleta de desconto: as casas mostram partes do mesmo prêmio e a roleta pára sempre em "PREMIUM R$17" */
+const rl = $('rl'), wheel = $('wheel'), wrap = $('wheelWrap');
+(function drawWheel() {
+  const N = 8, cx = 160, cy = 160, r = 142;
+  const cores = [['#007561','#fff'],['#ffce13','#112d2a'],['#112d2a','#fff'],['#ffffff','#003e35']];
+  // cada casa mostra uma parte do mesmo prêmio; a roleta sempre pára numa casa "PREMIUM R$17"
+  const casas = [['PREMIUM', 'R$' + R.preco, 23], ['BÔNUS', '+' + CONFIG.bonus.length, 27], ['GARANTIA', '7 DIAS', 18], ['ATIVIDADES', '+200', 20]];
+  const pt = (ang, rad) => [cx + rad * Math.sin(ang * Math.PI / 180), cy - rad * Math.cos(ang * Math.PI / 180)];
+  let g = `<circle cx="160" cy="160" r="158" fill="#003e35" stroke="#ffcc18" stroke-width="4"/>`;
+  for (let i = 0; i < N; i++) {
+    const a0 = i * 360 / N, a1 = (i + 1) * 360 / N, mid = (a0 + a1) / 2, [bg, fg] = cores[i % 4];
+    const [x0, y0] = pt(a0, r), [x1, y1] = pt(a1, r);
+    g += `<path d="M160 160L${x0.toFixed(2)} ${y0.toFixed(2)}A${r} ${r} 0 0 1 ${x1.toFixed(2)} ${y1.toFixed(2)}Z" fill="${bg}" stroke="#003e35" stroke-width="2"/>`;
+    const [peq, grande, tam] = casas[i % casas.length];
+    g += `<g transform="rotate(${mid} 160 160)" fill="${fg}" font-family="Inter,system-ui,sans-serif" text-anchor="middle"><text x="160" y="46" font-size="11" font-weight="800" letter-spacing=".5">${peq}</text><text x="160" y="74" font-size="${tam}" font-weight="900">${grande}</text></g>`;
+  }
+  let lamps = '';
+  for (let i = 0; i < 16; i++) { const [x, y] = pt(i * 22.5 + 11.25, 151); lamps += `<circle class="lamp" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.2" fill="#fff7c2"/>`; }
+  wheel.innerHTML = g + `<g>${lamps}</g>`;
+})();
+
+$('rlDe').textContent = `R$ ${brl(P.preco)}`;
+$('rlPor').innerHTML = `<small>R$</small>${brl(R.preco)}`;
+$('rlDiff').innerHTML = `Só <b style="color:#ffce13">R$ ${brl(R.preco - B.preco)} a mais</b> que o Plano Básico.`;
+$('rlList').innerHTML = [`+200 atividades de estimulação cognitiva`, `Os ${CONFIG.bonus.length} bônus do Premium`, `Acesso ${P.acesso.toLowerCase()}`, `Garantia de 7 dias`].map(t => `<li>${CK}<span>${t}</span></li>`).join('');
+$('rlNo').textContent = `Não, obrigado. Quero continuar com o Básico de R$ ${brl(B.preco)}`;
+const demoRoleta = !CONFIG.checkout.premiumRoleta;
+$('rlBuy').textContent = `Quero o Premium por R$ ${brl(R.preco)}`;
+$('rlBuy').href = demoRoleta ? '#pacotes' : CONFIG.checkout.premiumRoleta;
+rl.classList.toggle('is-demo', demoRoleta);
+
+let ganhou = false, girando = false, voltaFoco = null;
+function openRoleta() {
+  voltaFoco = document.activeElement;
+  rl.hidden = false; document.body.style.overflow = 'hidden';
+  (ganhou ? $('rlBuy') : $('rlGo')).focus();
+}
+function closeRoleta() {
+  if (girando) return;
+  rl.hidden = true; document.body.style.overflow = '';
+  if (voltaFoco) voltaFoco.focus();
+}
+function spin() {
+  if (girando || ganhou) return;
+  girando = true; $('rlGo').disabled = true; $('rlGo').textContent = 'Girando...';
+  const fim = 360 * 6 + 360 * (Math.random() < .5 ? 1 : .5) - 22.5 + (Math.random() * 24 - 12); // pára numa das casas "PREMIUM R$17" (0 ou 4)
+  const terminou = () => {
+    girando = false; ganhou = true; wrap.classList.add('done');
+    setTimeout(() => {
+      $('rlSpin').hidden = true; $('rlWin').hidden = false; $('rlBuy').focus();
+      confete();
+    }, reduce ? 0 : 450);
+  };
+  if (reduce) { wheel.style.transform = `rotate(${fim}deg)`; terminou(); return; }
+  wrap.classList.add('spinning');
+  requestAnimationFrame(() => { wheel.style.transform = `rotate(${fim}deg)`; });
+  wheel.addEventListener('transitionend', terminou, { once: true });
+}
+$('rlGo').addEventListener('click', spin);
+$('hub').addEventListener('click', spin);
+$('rlX').addEventListener('click', closeRoleta);
+rl.addEventListener('click', e => { if (e.target === rl) closeRoleta(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !rl.hidden) closeRoleta(); });
+$('rlBuy').addEventListener('click', e => {if (CONFIG.checkout.premiumRoleta && CONFIG.checkout.premiumRoleta!=='#pacotes') return; e.preventDefault();closeRoleta(); toast('Prévia da página. Pagamentos desativados.');});
+$('rlNo').addEventListener('click',()=>{if (CONFIG.checkout.basico && CONFIG.checkout.basico!=='#pacotes') { location.assign(CONFIG.checkout.basico); return; } closeRoleta(); toast('Prévia da página. Pagamentos desativados.');});
+
+function confete() {
+  if (reduce) return;
+  const c = $('confetti'), ctx = c.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2);
+  c.hidden = false; c.width = innerWidth * dpr; c.height = innerHeight * dpr; ctx.scale(dpr, dpr);
+  const cores = ['#007561', '#ffce13', '#112d2a', '#ffffff', '#ffcc18', '#cb3023'];
+  const ps = [];
+  const rajada = (x, dir) => { for (let i = 0; i < 90; i++) { const ang = (dir * (25 + Math.random() * 45)) * Math.PI / 180, v = 9 + Math.random() * 9;
+    ps.push({ x, y: innerHeight * 0.75, vx: Math.sin(ang) * v, vy: -Math.cos(ang) * v - 4, w: 6 + Math.random() * 6, h: 4 + Math.random() * 5, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cores[i % cores.length], o: 1 }); } };
+  rajada(0, 1); rajada(innerWidth, -1);
+  for (let i = 0; i < 70; i++) ps.push({ x: Math.random() * innerWidth, y: -20 - Math.random() * 200, vx: (Math.random() - .5) * 2, vy: 2 + Math.random() * 3, w: 6 + Math.random() * 6, h: 4 + Math.random() * 5, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cores[i % cores.length], o: 1 });
+  const t0 = performance.now();
+  (function frame(t) {
+    const el = t - t0;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (const p of ps) {
+      p.vy += 0.28; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      if (el > 2600) p.o = Math.max(0, p.o - 0.025);
+      ctx.save(); ctx.globalAlpha = p.o; ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
+    }
+    if (el < 4000) requestAnimationFrame(frame); else { ctx.clearRect(0, 0, innerWidth, innerHeight); c.hidden = true; }
+  })(t0);
+}
+
+/* garantia, FAQ, rodapé */
+if (CONFIG.reembolso) { $('refund').hidden = false; $('refund').textContent = CONFIG.reembolso; }
+
+$('faq').innerHTML = FAQ().filter(f => f[1]).map(([q,a]) => `<details><summary>${q}</summary><p>${esc(a)}</p></details>`).join('');
+const fl = [];
+if (CONFIG.links.privacidade) fl.push(`<a href="${esc(CONFIG.links.privacidade)}">Política de privacidade</a>`);
+if (CONFIG.links.termos) fl.push(`<a href="${esc(CONFIG.links.termos)}">Termos de uso</a>`);
+if (CONFIG.suporte.email) fl.push(`<span>Suporte: ${esc(CONFIG.suporte.email)}</span>`);
+if (CONFIG.suporte.whatsapp) fl.push(`<span>WhatsApp: ${esc(CONFIG.suporte.whatsapp)}</span>`);
+$('flinks').innerHTML = fl.join('');
+$('fowner').textContent = `© ${new Date().getFullYear()} ${CONFIG.responsavel ? '· ' + CONFIG.responsavel + ' · ' : '· '}Todos os direitos reservados.`;
+
+/* rolagem suave para os planos */
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('pacotes').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }));
+
+let tt;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 3200); }
+
+/* painel de pendências (só para você, desligue em CONFIG.mostrarPendencias) */
+const pend = [];
+if (demo.basico) pend.push('Link de checkout do Básico');
+if (demo.premium) pend.push('Link de checkout do Premium');
+if (CONFIG.roleta.ativa && !CONFIG.checkout.premiumRoleta) pend.push(`Link de checkout do Premium por R$ ${brl(CONFIG.roleta.preco)} (roleta)`);
+if (!CONFIG.imagens.mockupHero) pend.push('Imagem do mockup (hoje: espaço vazio)');
+if (!CONFIG.imagens.paginas.length) pend.push('Imagens A4 da galeria (hoje: espaços vazios)');
+
+if (!CONFIG.dataRevisao) pend.push('Data de revisão legislativa (FAQ oculta)');
+if (!CONFIG.politicaAtualizacao) pend.push('Política de atualização do Premium (FAQ oculta)');
+
+if (!CONFIG.acessoBasicoDetalhe) pend.push('Regra do acesso de 6 meses (FAQ oculta)');
+if (!CONFIG.reembolso) pend.push('Instruções reais de reembolso');
+if (!CONFIG.suporte.email && !CONFIG.suporte.whatsapp) pend.push('Canal de suporte');
+if (!CONFIG.responsavel) pend.push('Responsável legal / CNPJ');
+if (!CONFIG.links.privacidade || !CONFIG.links.termos) pend.push('Política de privacidade e termos de uso');
+pend.push(`Confirmar que os ${CONFIG.bonus.length} bônus estão prontos antes de publicar`);
+if (CONFIG.bonus.some(b => !b.imagem)) pend.push('Imagens dos bônus (hoje: espaços vazios)');
+if (CONFIG.mostrarPendencias && pend.length) {
+  const d = document.createElement('details'); d.className = 'pend';
+  d.innerHTML = `<summary>Pendências antes de publicar (${pend.length})</summary><ul>${pend.map(p=>`<li>${p}</li>`).join('')}</ul>`;
+  document.body.appendChild(d);
+}
+}
+
+/* as imagens abaixo do topo só começam a baixar depois que a página principal carregou (o topo aparece mais rápido) */
+const soltar = el => { el.querySelectorAll('source[data-srcset]').forEach(x => { x.srcset = x.dataset.srcset; x.removeAttribute('data-srcset'); });
+  el.querySelectorAll('img[data-src]').forEach(i => { i.src = i.dataset.src; i.removeAttribute('data-src'); }); };
+const iniciarImagens = () => {
+  const secs = [...document.querySelectorAll('section, .rl')].filter(x => x.querySelector('img[data-src]'));
+  if (!('IntersectionObserver' in window)) return secs.forEach(soltar);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { soltar(e.target); io.unobserve(e.target); } }), { rootMargin: '800px 0px' });
+  secs.forEach(x => io.observe(x));
+};
+iniciarImagens();
+</script>
+</body></html>
